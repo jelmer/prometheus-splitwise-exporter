@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prometheus-splitwise-exporter"
-version = "0.12"
+version = "0.12.1"
 maintainers = [{name = "Jelmer Vernooij", email = "jelmer@jelmer.uk"}]
 license = {text = "Apachev2"}
 dependencies = [
